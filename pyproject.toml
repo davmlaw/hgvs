@@ -48,6 +48,7 @@ dependencies = [
 
 [project.optional-dependencies]
 py2-only = ["unicodecsv"]
+cdot = ["cdot>=0.2.39"]
 
 [project.scripts]
 vvhgvs-shell = "vvhgvs.shell:shell"
